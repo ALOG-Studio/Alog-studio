@@ -1,0 +1,14 @@
+
+{
+  "name": "ALOG Studio | Tactical Portal",
+  "short_name": "ALOG Portal",
+  "description": "The command center for ALOG Studio assets and systems.",
+  "themeColor": "#0f172a",
+  "backgroundColor": "#0f172a",
+  "display": "standalone",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
